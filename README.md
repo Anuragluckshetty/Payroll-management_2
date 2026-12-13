@@ -59,13 +59,3 @@ Potential future enhancements to the system include:
 - **Enhanced Reporting and Analytics:** Implement advanced reporting features to analyze payroll data and generate insights.
 - **Integration with Accounting Software:** Integrate the system with accounting software for seamless financial management.
 
-## Contributors
-
-- [Hari](https://github.com/hari): Presentation (75%)
-- [Pandit](https://github.com/pandit): Future Enhancements (8.3%)
-- [Deekshith](https://github.com/deekshith): Future Enhancements (8.3%)
-- [Sudeep](https://github.com/sudeep): Future Enhancements (8.3%)
-
-## License
-
-This project is licensed under the [MIT License](https://github.com/Hari-hara7/PayrollManagementSystem/blob/main/LICENSE).
