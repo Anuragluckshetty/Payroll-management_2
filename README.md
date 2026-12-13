@@ -26,7 +26,7 @@ To run the Employee Payroll Management System on your local machine, follow thes
 1. Clone the repository to your local machine:
 
    ```bash
-   git clone https://github.com/Hari-hara7/PayrollManagementSystem.git
+   git clone https://github.com/Anuragluckshetty/PayrollManagementSystem.git
    ```
 
 2. Navigate to the project directory:
@@ -59,3 +59,8 @@ Potential future enhancements to the system include:
 - **Enhanced Reporting and Analytics:** Implement advanced reporting features to analyze payroll data and generate insights.
 - **Integration with Accounting Software:** Integrate the system with accounting software for seamless financial management.
 
+## Author
+
+**Anurag Luckshetty**
+
+- GitHub: [github.com/Anuragluckshetty](https://github.com/Anuragluckshetty)
